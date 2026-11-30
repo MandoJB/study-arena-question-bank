@@ -11405,5 +11405,1886 @@
     "correct": 0,
     "explanation": "(15.8 − 16.4 + 1.9) / 16.4 = 7.93%.",
     "source": "Chapter_04&20_PPT.pptx, Chapter 4"
+  },
+  {
+    "id": "3d7f7f76bc51bf970ac86f2d45185a79",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "ETFs",
+    "difficulty": "Easy",
+    "question": "Which feature allows an ETF investor to react to an intraday market price?",
+    "options": [
+      "ETF shares cannot be sold before year-end",
+      "ETF NAV is always fixed",
+      "ETF shares trade on an exchange during the day",
+      "ETF distributions are guaranteed"
+    ],
+    "correct": 2,
+    "explanation": "ETF shares trade intraday like stocks.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "52f8a7a61266a85b4dfab6ed3f027470",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Dollar-weighted returns",
+    "difficulty": "Hard",
+    "question": "An investor has successive annual net cash flows [-570, -425, 205, 780] dollars. What is the annual dollar-weighted return?",
+    "options": [
+      "3.6151%",
+      "2.5605%",
+      "-0.8525%",
+      "-0.4263%"
+    ],
+    "correct": 3,
+    "explanation": "Solve NPV = 0 using cash flows [-570, -425, 205, 780]. Answer: -0.4263%.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "f1258caa3e8bc99d9b6d3925e4ca0731",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Dollar-weighted returns",
+    "difficulty": "Medium",
+    "question": "Suppose you purchase 100 shares of GM stock at the beginning of year 1 and another 100 shares at the end of year 1. You sell all 200 shares at the end of year 2. Prices are $50, $55 and $65 respectively, with no dividends. Your dollar-weighted return is ___ your time-weighted return.",
+    "options": [
+      "The same as",
+      "Higher than",
+      "Less than",
+      "Exactly proportional to"
+    ],
+    "correct": 1,
+    "explanation": "More capital is invested during the higher-return second year.",
+    "source": "Review for exam 3.pptx, review question 1"
+  },
+  {
+    "id": "37504e7c56a83ef948693061d48c6076",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "20",
+    "chapterTitle": "Hedge Funds",
+    "topic": "Fees",
+    "difficulty": "Medium",
+    "question": "Which fee is most distinctive of the typical hedge fund compensation structure in the slides?",
+    "options": [
+      "A mandatory front-end retail commission",
+      "A fixed brokerage ticket fee",
+      "A performance incentive fee",
+      "A guaranteed dividend"
+    ],
+    "correct": 2,
+    "explanation": "Incentive compensation depends on performance under the fund terms.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "2b8182256f031d5bffc589104e309d1d",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fees and loads",
+    "difficulty": "Easy",
+    "question": "Which annual charge is associated with fund distribution and marketing?",
+    "options": [
+      "12b-1 fee",
+      "Capital gain distribution",
+      "Front-end load",
+      "Back-end load"
+    ],
+    "correct": 0,
+    "explanation": "12b-1 charges fund marketing and distribution.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "5ac66ee0d79565a117152060a03861cd",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Sharpe ratio",
+    "difficulty": "Medium",
+    "question": "A portfolio earns 18.55%, risk-free return is 5.25%, market return is 14.8%, beta is 1.28, total SD is 21.6% and residual SD is 7.1%. Calculate its Sharpe ratio.",
+    "options": [
+      "1.8732",
+      "0.0498",
+      "0.6157",
+      "0.8588"
+    ],
+    "correct": 2,
+    "explanation": "Calculation: (18.55 − 5.25)/21.6. Answer: 0.6157.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "25de99d52a71bb1f12a00aec4ec03b1f",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fund taxation",
+    "difficulty": "Easy",
+    "question": "In a taxable account, which fund distributions generally may create taxable income?",
+    "options": [
+      "Neither type of distribution",
+      "Dividend and realized capital gain distributions",
+      "Only share purchases",
+      "Only unrealized fund gains"
+    ],
+    "correct": 1,
+    "explanation": "Both dividend and capital gain distributions may be taxable.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "82765448563c36569a805d628b2c7e1b",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Jensen alpha",
+    "difficulty": "Medium",
+    "question": "A portfolio earns 24.4%, risk-free return is 7.5%, market return is 18.4%, beta is 2.09, total SD is 28.8% and residual SD is 9.8%. Calculate its Jensen alpha.",
+    "options": [
+      "-5.88%",
+      "1.62%",
+      "16.90%",
+      "5.88%"
+    ],
+    "correct": 0,
+    "explanation": "Calculation: 24.4 − 7.5 − 2.09 × (18.4 − 7.5). Answer: -5.88%.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "1c16366e7ee81ec79df09cef124bc37f",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "20",
+    "chapterTitle": "Hedge Funds",
+    "topic": "Fund structure",
+    "difficulty": "Easy",
+    "question": "Which private investment pool is generally limited to eligible wealthy or institutional investors and can pursue more flexible strategies than retail mutual funds?",
+    "options": [
+      "Retail index fund",
+      "Hedge fund",
+      "Money market fund",
+      "Unit trust"
+    ],
+    "correct": 1,
+    "explanation": "Hedge funds generally face fewer investment restrictions, not zero regulation.",
+    "source": "Review for exam 3.pptx, review question 13"
+  },
+  {
+    "id": "52082275ba098cb8a5b6dac337e9e9a8",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Share redemptions",
+    "difficulty": "Medium",
+    "question": "A fund has $473 million assets, $23 million liabilities, and 50 million shares. It redeems 2 million shares at NAV. What is its remaining portfolio value in dollars?",
+    "options": [
+      "432,000,000",
+      "473,000,000",
+      "455,000,000",
+      "471,000,000"
+    ],
+    "correct": 2,
+    "explanation": "NAV = $9. Assets fall by $18 million. Answer: 455,000,000.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "4f8123dc4364556ec15e2e3084cd41a0",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Sharpe ratio",
+    "difficulty": "Medium",
+    "question": "A portfolio earns 21.8%, risk-free return is 6.5%, market return is 16.8%, beta is 1.73, total SD is 25.6% and residual SD is 8.6%. Calculate its Sharpe ratio.",
+    "options": [
+      "-0.0984",
+      "0.8516",
+      "0.5977",
+      "1.7791"
+    ],
+    "correct": 2,
+    "explanation": "Calculation: (21.8 − 6.5)/25.6. Answer: 0.5977.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "0e87b48fdf149bfbcebf3a352cfa4e24",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fund returns",
+    "difficulty": "Hard",
+    "question": "A no-load mutual fund starts with $390 million assets and 15 million shares. It ends with $440 million gross assets and 16 million shares. Expenses equal 2% of ending gross assets. Income distributions are $4 and capital gains distributions $0.25 per share. No debt. What is the return?",
+    "options": [
+      "20.00%",
+      "3.65%",
+      "16.35%",
+      "22.12%"
+    ],
+    "correct": 0,
+    "explanation": "Initial NAV $26; ending net NAV $26.95; return = (26.95 − 26 + 4.25)/26. Answer: 20.00%.",
+    "source": "Review for exam 3.pptx, review question 12"
+  },
+  {
+    "id": "1a0df84c5d4dd5a1c30b35f171d104cd",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fund information",
+    "difficulty": "Easy",
+    "question": "Which fund type must periodically disclose portfolio composition to the public?",
+    "options": [
+      "ADRs",
+      "Private equity funds",
+      "Mutual funds",
+      "Private hedge funds"
+    ],
+    "correct": 2,
+    "explanation": "Mutual funds have public disclosure obligations.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "cb3f95c9c7b609faa5fa902704583188",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fund classifications",
+    "difficulty": "Medium",
+    "question": "An investor selects a retirement fund whose stock allocation declines as the retirement date approaches. Which policy is being used?",
+    "options": [
+      "Static life-cycle allocation",
+      "Sector concentration",
+      "Market-neutral arbitrage",
+      "Target-maturity life-cycle allocation"
+    ],
+    "correct": 3,
+    "explanation": "Target-maturity funds become more conservative over time.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "8bfd860c1f731d053e7f7e2dd1be3e86",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Treynor measure",
+    "difficulty": "Hard",
+    "question": "In the review example, stock B has excess-return regression 3% + 0.9(Rm − Rf), residual SD 11.4%, total SD 13.9%, Rf 6% and Rm 14%. Calculate its Treynor measure as a decimal return per unit beta.",
+    "options": [
+      "0.1133",
+      "0.0333",
+      "0.7338",
+      "11.3333"
+    ],
+    "correct": 0,
+    "explanation": "Expected excess return = 10.2%. Use decimal excess return divided by beta. Answer: 0.1133.",
+    "source": "Review for exam 3.pptx, review question 7 (original regression)"
+  },
+  {
+    "id": "06db69bd68350391667658c0b6896c8e",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Time-weighted returns",
+    "difficulty": "Medium",
+    "question": "Annual share prices at successive year boundaries are [190, 220, 180, 190]; dividends per share for the respective years are [5, 5, 5]. Calculate the geometric time-weighted return (annual percentage).",
+    "options": [
+      "2.56%",
+      "7.88%",
+      "-0.43%",
+      "3.62%"
+    ],
+    "correct": 0,
+    "explanation": "Annual returns: 18.421053%, -15.909091%, 8.333333%. Compound growth factors and take the nth root. Answer: 2.56%.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "2f2bf104162e5fe2a0e916d0424c3a10",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fund classifications",
+    "difficulty": "Easy",
+    "question": "The type of mutual fund that primarily engages in market timing is called what?",
+    "options": [
+      "Index fund",
+      "Sector fund",
+      "Money market fund",
+      "Asset allocation fund"
+    ],
+    "correct": 3,
+    "explanation": "Flexible asset allocation shifts weights according to forecasts.",
+    "source": "Review for exam 3.pptx"
+  },
+  {
+    "id": "11ccba8898fe0fba976b80b34c6fe817",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Information ratio",
+    "difficulty": "Hard",
+    "question": "A portfolio earns 26.35%, risk-free return is 8.25%, market return is 19.6%, beta is 2.36, total SD is 31.2% and residual SD is 10.7%. Calculate its Information ratio.",
+    "options": [
+      "1.6916",
+      "-0.2784",
+      "0.5801",
+      "-0.8118"
+    ],
+    "correct": 3,
+    "explanation": "Calculation: [26.35 − 8.25 − 2.36 × (19.6 − 8.25)]/10.7. Answer: -0.8118.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "288ed91332d3f8c5fc25e945ed68fbc1",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "20",
+    "chapterTitle": "Hedge Funds",
+    "topic": "Directional strategies",
+    "difficulty": "Easy",
+    "question": "Hedge funds ___ engage in market timing and ___ take extensive derivative positions.",
+    "options": [
+      "Can; cannot",
+      "Cannot; can",
+      "Cannot; cannot",
+      "Can; can"
+    ],
+    "correct": 3,
+    "explanation": "Both strategies can be used, subject to applicable limits.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "47e67bee2af41573f41b74ea409b37b5",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Time-weighted returns",
+    "difficulty": "Medium",
+    "question": "Annual share prices at successive year boundaries are [20, 22, 19]; dividends per share for the respective years are [2, 2]. Calculate the arithmetic time-weighted return (annual percentage).",
+    "options": [
+      "7.03%",
+      "11.91%",
+      "15.45%",
+      "7.73%"
+    ],
+    "correct": 3,
+    "explanation": "Annual returns: 20.000000%, -4.545455%. Average the annual returns. Answer: 7.73%.",
+    "source": "Review for exam 3.pptx, review question 2"
+  },
+  {
+    "id": "1afe3d12044ee87a362bc9638849f347",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Information ratio",
+    "difficulty": "Hard",
+    "question": "A portfolio earns 23.1%, risk-free return is 7%, market return is 17.6%, beta is 1.91, total SD is 27.2% and residual SD is 9.2%. Calculate its Information ratio.",
+    "options": [
+      "0.5919",
+      "-0.4507",
+      "1.7500",
+      "-0.1524"
+    ],
+    "correct": 1,
+    "explanation": "Calculation: [23.1 − 7 − 1.91 × (17.6 − 7)]/9.2. Answer: -0.4507.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "bd189b226d55064ead450129ae09dcef",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Information ratio",
+    "difficulty": "Hard",
+    "question": "In the review example, stock A has excess-return regression 2.5% + 1.75(Rm − Rf), residual SD 12.5%, total SD 35.6%, Rf 6% and Rm 14%. Calculate its Information ratio.",
+    "options": [
+      "1.3200",
+      "0.4635",
+      "0.0702",
+      "0.2000"
+    ],
+    "correct": 3,
+    "explanation": "Expected excess return = 16.5%. Use alpha divided by residual SD. Answer: 0.2000.",
+    "source": "Review for exam 3.pptx, review question 7 (original regression)"
+  },
+  {
+    "id": "909a497e619da51b1126a4c25558e3a1",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fund classifications",
+    "difficulty": "Easy",
+    "question": "A fund that invests in securities worldwide, including the United States, is called what?",
+    "options": [
+      "Emerging market fund",
+      "Global fund",
+      "Regional fund",
+      "International fund"
+    ],
+    "correct": 1,
+    "explanation": "Global includes the US; international excludes it.",
+    "source": "Review for exam 3.pptx"
+  },
+  {
+    "id": "93d62419c87f93ca63b7973991f873aa",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "20",
+    "chapterTitle": "Hedge Funds",
+    "topic": "Directional strategies",
+    "difficulty": "Medium",
+    "question": "A manager buys an unhedged basket of airline shares because she expects travel demand to rise. What risk is she deliberately taking?",
+    "options": [
+      "Market-neutral relative value",
+      "No market exposure",
+      "Pure residual alpha only",
+      "Directional sector exposure"
+    ],
+    "correct": 3,
+    "explanation": "The strategy profits if the sector rises and is not hedged.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "6529262111470c9b30bfd5b6cbfdd3ce",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fund performance",
+    "difficulty": "Medium",
+    "question": "A fund has outperformed for one year. What is a reasonable conclusion under the course discussion of persistence?",
+    "options": [
+      "It is guaranteed to outperform next year",
+      "It must have zero expenses",
+      "One year alone does not establish lasting skill",
+      "It cannot have benefited from luck"
+    ],
+    "correct": 2,
+    "explanation": "Past performance can reflect luck as well as skill.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "2f85b9de50ed3c48a0d111b239489c65",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "20",
+    "chapterTitle": "Hedge Funds",
+    "topic": "Fund structure",
+    "difficulty": "Easy",
+    "question": "What do mutual funds and hedge funds have in common?",
+    "options": [
+      "Both require multi-year lockups",
+      "They pool investor assets under professional management",
+      "Both must disclose all holdings publicly",
+      "Both are restricted to accredited investors"
+    ],
+    "correct": 1,
+    "explanation": "Pooling assets is the shared feature.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "2c754f64757de26f3e61cf4e6bc481d7",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Dollar-weighted returns",
+    "difficulty": "Hard",
+    "question": "An investor has successive annual net cash flows [-40, 26, 21] dollars. What is the annual dollar-weighted return?",
+    "options": [
+      "7.7273%",
+      "7.0259%",
+      "23.8238%",
+      "11.9119%"
+    ],
+    "correct": 3,
+    "explanation": "Solve NPV = 0 using cash flows [-40, 26, 21]. Answer: 11.9119%.",
+    "source": "Review for exam 3.pptx, review question 2"
+  },
+  {
+    "id": "ca56b825f793eaaaaf142a28dde493db",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fund returns",
+    "difficulty": "Medium",
+    "question": "A fund begins with NAV $12.70, ends with NAV $12.20, and pays $1.30 per share in distributions. What is the investor return?",
+    "options": [
+      "6.30%",
+      "6.56%",
+      "10.24%",
+      "-3.94%"
+    ],
+    "correct": 0,
+    "explanation": "(12.2 − 12.7 + 1.3) / 12.7. Answer: 6.30%.",
+    "source": "November 17 class quiz"
+  },
+  {
+    "id": "526bd1f3fc31062c54a096afa80b4b07",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Net asset value",
+    "difficulty": "Easy",
+    "question": "A fund has $66 million in assets, $0.045 million in liabilities and 6 million shares outstanding. What is NAV per share?",
+    "options": [
+      "10.99 dollars",
+      "9.42 dollars",
+      "11.00 dollars",
+      "11.01 dollars"
+    ],
+    "correct": 0,
+    "explanation": "NAV = (66 − 0.045) / 6. Answer: 10.99 dollars.",
+    "source": "November 17 class quiz, question 1"
+  },
+  {
+    "id": "e69dcf21e22b144a165ad0263e9a6efe",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Time-weighted returns",
+    "difficulty": "Medium",
+    "question": "Annual share prices at successive year boundaries are [20, 22, 19]; dividends per share for the respective years are [2, 2]. Calculate the geometric time-weighted return (annual percentage).",
+    "options": [
+      "7.73%",
+      "7.03%",
+      "11.91%",
+      "14.55%"
+    ],
+    "correct": 1,
+    "explanation": "Annual returns: 20.000000%, -4.545455%. Compound growth factors and take the nth root. Answer: 7.03%.",
+    "source": "Review for exam 3.pptx, review question 2"
+  },
+  {
+    "id": "a74edb74dcf593ac04a6cb3a672e8196",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "20",
+    "chapterTitle": "Hedge Funds",
+    "topic": "Portable alpha",
+    "difficulty": "Hard",
+    "question": "A manager finds an alpha-producing strategy in bonds but wants equity market exposure. Which action illustrates portable alpha?",
+    "options": [
+      "Increase unhedged bond beta",
+      "Buy only the equity index and abandon alpha",
+      "Hedge the bond strategy’s systematic exposure and add passive equity exposure",
+      "Sell the alpha strategy and hold cash"
+    ],
+    "correct": 2,
+    "explanation": "Portable alpha separates alpha from desired beta exposure.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "cdb71183902b2f338de1d785b78e6d3c",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Time-weighted returns",
+    "difficulty": "Medium",
+    "question": "Annual share prices at successive year boundaries are [190, 200, 200, 200]; dividends per share for the respective years are [0, 0, 0]. Calculate the geometric time-weighted return (annual percentage).",
+    "options": [
+      "5.26%",
+      "1.75%",
+      "1.72%",
+      "2.61%"
+    ],
+    "correct": 2,
+    "explanation": "Annual returns: 5.263158%, 0.000000%, 0.000000%. Compound growth factors and take the nth root. Answer: 1.72%.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "db700b733da29f590c54b3b28f68e5cc",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Sharpe ratio",
+    "difficulty": "Medium",
+    "question": "A portfolio earns 15.3%, risk-free return is 4%, market return is 12.8%, beta is 0.83, total SD is 17.6% and residual SD is 5.6%. Calculate its Sharpe ratio.",
+    "options": [
+      "2.0179",
+      "0.2270",
+      "0.6420",
+      "0.8693"
+    ],
+    "correct": 2,
+    "explanation": "Calculation: (15.3 − 4)/17.6. Answer: 0.6420.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "20555ec4cbe9a0a73788eddcfbcc45ed",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Jensen alpha",
+    "difficulty": "Medium",
+    "question": "A portfolio earns 17.9%, risk-free return is 5%, market return is 14.4%, beta is 1.19, total SD is 20.8% and residual SD is 6.8%. Calculate its Jensen alpha.",
+    "options": [
+      "-1.71%",
+      "12.90%",
+      "6.71%",
+      "1.71%"
+    ],
+    "correct": 3,
+    "explanation": "Calculation: 17.9 − 5 − 1.19 × (14.4 − 5). Answer: 1.71%.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "5388188b273ab95054b8088313ad20a4",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Net asset value",
+    "difficulty": "Medium",
+    "question": "A portfolio is worth $149 million; accrued liabilities are $8 million and 9 million shares are outstanding. Calculate NAV.",
+    "options": [
+      "16.56 dollars",
+      "17.44 dollars",
+      "15.67 dollars",
+      "14.10 dollars"
+    ],
+    "correct": 2,
+    "explanation": "NAV = (149 − 8)/9. Answer: 15.67 dollars.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "48e88936d3e8b924bbd3a6103ae3c920",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fund returns",
+    "difficulty": "Medium",
+    "question": "A fund begins with NAV $14.10, ends with NAV $12.90, and pays $2.30 per share in distributions. What is the investor return?",
+    "options": [
+      "16.31%",
+      "7.80%",
+      "8.53%",
+      "-8.51%"
+    ],
+    "correct": 1,
+    "explanation": "(12.9 − 14.1 + 2.3) / 14.1. Answer: 7.80%.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "ddc39829dff102e55b2008eafe6114de",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fund functions",
+    "difficulty": "Easy",
+    "question": "Mutual funds provide which of the following for shareholders?",
+    "options": [
+      "Professional management",
+      "All of these choices are correct",
+      "Record keeping and administration",
+      "Diversification"
+    ],
+    "correct": 1,
+    "explanation": "All three are services provided by investment companies.",
+    "source": "Review for exam 3.pptx"
+  },
+  {
+    "id": "2c40f4936cfe195016c119b366aecab6",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Sharpe ratio",
+    "difficulty": "Medium",
+    "question": "Risk-free rate 6%, market return 18%. Fund A: return 24%, SD 30%, beta 1; Fund B: return 12%, SD 10%, beta 1; Fund C: return 22%, SD 20%, beta 1; Market index: return 18%, SD 16%, beta 1. Which has the highest Sharpe ratio?",
+    "options": [
+      "Fund A",
+      "Market index",
+      "Fund C",
+      "Fund B"
+    ],
+    "correct": 2,
+    "explanation": "Fund A: 0.6000; Fund B: 0.6000; Fund C: 0.8000; Market index: 0.7500. Compare the measures in consistent units.",
+    "source": "Chapter 18 Practice_w_answers.pdf, question 3"
+  },
+  {
+    "id": "18db4854788327ebe8318de1c283b2e1",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Performance measure selection",
+    "difficulty": "Easy",
+    "question": "A client will hold exactly one risky fund plus Treasury bills. Which risk-adjusted measure best ranks the candidates?",
+    "options": [
+      "Portfolio beta alone",
+      "Treynor measure",
+      "Sharpe ratio",
+      "Information ratio"
+    ],
+    "correct": 2,
+    "explanation": "Total volatility matters for a standalone risky holding.",
+    "source": "Chapter_18_PPT.pptx"
+  },
+  {
+    "id": "d66377e1b9b8c547e66d38fbf7a06983",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Dollar-weighted returns",
+    "difficulty": "Hard",
+    "question": "An investor has successive annual net cash flows [-570, 200, 200, 200] dollars. What is the annual dollar-weighted return?",
+    "options": [
+      "1.7245%",
+      "5.2184%",
+      "1.7544%",
+      "2.6092%"
+    ],
+    "correct": 3,
+    "explanation": "Solve NPV = 0 using cash flows [-570, 200, 200, 200]. Answer: 2.6092%.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "90e38c52ccb6d8fd0d7bd1433416154e",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Treynor measure",
+    "difficulty": "Medium",
+    "question": "Risk-free rate 6%, market return 18%. Fund A: return 13%, SD 10%, beta 0.5; Fund B: return 19%, SD 20%, beta 1; Fund C: return 25%, SD 30%, beta 1.5; Market index: return 18%, SD 16%, beta 1. Which has the highest Treynor measure?",
+    "options": [
+      "Market index",
+      "Fund A",
+      "Fund C",
+      "Fund B"
+    ],
+    "correct": 1,
+    "explanation": "Fund A: 14.0000; Fund B: 13.0000; Fund C: 12.6667; Market index: 12.0000. Compare the measures in consistent units.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "4d23f367cf6ce8c6263f297c9042dc67",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Net asset value",
+    "difficulty": "Easy",
+    "question": "What is the primary per-share measure of an investor’s stake in an investment company?",
+    "options": [
+      "Gross asset value",
+      "Average asset value",
+      "Net asset value",
+      "Total asset value"
+    ],
+    "correct": 2,
+    "explanation": "NAV is net assets divided by shares outstanding.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "1ac51f3a95f5a95cb35dd1af6d3fe7f9",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Sharpe ratio",
+    "difficulty": "Hard",
+    "question": "In the review example, stock B has excess-return regression 3% + 0.9(Rm − Rf), residual SD 11.4%, total SD 13.9%, Rf 6% and Rm 14%. Calculate its Sharpe ratio.",
+    "options": [
+      "0.2158",
+      "11.3333",
+      "0.8947",
+      "0.7338"
+    ],
+    "correct": 3,
+    "explanation": "Expected excess return = 10.2%. Use total SD. Answer: 0.7338.",
+    "source": "Review for exam 3.pptx, review question 7 (original regression)"
+  },
+  {
+    "id": "1299498ec21f92b0a8ab78c0d8f2fe5d",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Beta-adjusted performance",
+    "difficulty": "Hard",
+    "question": "A portfolio earns 17.25%, risk-free return is 4.75%, market return is 14%, beta is 1.1, total SD is 20% and residual SD is 6.5%. What is its return when combined with risk-free borrowing or lending to target beta of 1?",
+    "options": [
+      "14.00%",
+      "17.25%",
+      "16.11%",
+      "18.50%"
+    ],
+    "correct": 2,
+    "explanation": "Calculation: 4.75 + (17.25 − 4.75)/1.1. Answer: 16.11%.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "53ccd01793e0bf28427828d2ce2caf27",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Treynor measure",
+    "difficulty": "Medium",
+    "question": "A portfolio earns 22.45%, risk-free return is 6.75%, market return is 17.2%, beta is 1.82, total SD is 26.4% and residual SD is 8.9%. Calculate its Treynor measure as a decimal return per unit beta.",
+    "options": [
+      "0.0863",
+      "0.1234",
+      "-0.0182",
+      "0.5947"
+    ],
+    "correct": 0,
+    "explanation": "Calculation: (22.45 − 6.75)/(100 × 1.82). Answer: 0.0863.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "ea552b8098476e616d3cb97fe1f75f9a",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Sharpe ratio",
+    "difficulty": "Medium",
+    "question": "A portfolio earns 25.05%, risk-free return is 7.75%, market return is 18.8%, beta is 2.18, total SD is 29.6% and residual SD is 10.1%. Calculate its Sharpe ratio.",
+    "options": [
+      "1.7129",
+      "-0.2294",
+      "0.5845",
+      "0.8463"
+    ],
+    "correct": 2,
+    "explanation": "Calculation: (25.05 − 7.75)/29.6. Answer: 0.5845.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "e7ba696e2ac8242fb796360c4e6aa01a",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Net asset value",
+    "difficulty": "Easy",
+    "question": "A fund has $225 million in assets, $30 million in liabilities and 10 million shares outstanding. What is NAV per share?",
+    "options": [
+      "17.73 dollars",
+      "22.50 dollars",
+      "25.50 dollars",
+      "19.50 dollars"
+    ],
+    "correct": 3,
+    "explanation": "NAV = (225 − 30) / 10. Answer: 19.50 dollars.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "ab841338a5c634c325929116d09c48df",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fund classifications",
+    "difficulty": "Easy",
+    "question": "Mutual funds holding equities and fixed-income securities in relatively stable proportions are called what?",
+    "options": [
+      "Balanced funds",
+      "Index funds",
+      "Flexible asset allocation funds",
+      "Income funds"
+    ],
+    "correct": 0,
+    "explanation": "Balanced funds hold both asset classes.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "3d3c21c9ff49fe6821a6c2acacad918d",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Time-weighted returns",
+    "difficulty": "Medium",
+    "question": "Annual share prices at successive year boundaries are [100, 120, 90, 100]; dividends per share for the respective years are [4, 4, 4]. Calculate the arithmetic time-weighted return (annual percentage).",
+    "options": [
+      "17.89%",
+      "3.92%",
+      "5.96%",
+      "-0.16%"
+    ],
+    "correct": 2,
+    "explanation": "Annual returns: 24.000000%, -21.666667%, 15.555556%. Average the annual returns. Answer: 5.96%.",
+    "source": "Chapter 18 Practice_w_answers.pdf, question 1; November 10 class quiz"
+  },
+  {
+    "id": "34fb80a5ca4f3cfa052f6bcbf0a7d567",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "20",
+    "chapterTitle": "Hedge Funds",
+    "topic": "Data mining",
+    "difficulty": "Medium",
+    "question": "A researcher searches thousands of historical price patterns for a signal. What is the technique called?",
+    "options": [
+      "Beta matching",
+      "Fund redemption",
+      "Front-end loading",
+      "Data mining"
+    ],
+    "correct": 3,
+    "explanation": "Data mining searches large datasets for patterns.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "d62371871ff2a8b976886c1e665b2973",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Jensen alpha",
+    "difficulty": "Medium",
+    "question": "A portfolio earns 14.65%, risk-free return is 3.75%, market return is 12.4%, beta is 0.74, total SD is 16.8% and residual SD is 5.3%. Calculate its Jensen alpha.",
+    "options": [
+      "8.25%",
+      "-4.50%",
+      "4.50%",
+      "10.90%"
+    ],
+    "correct": 2,
+    "explanation": "Calculation: 14.65 − 3.75 − 0.74 × (12.4 − 3.75). Answer: 4.50%.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "affe2aeb8d503bfffbc505a49442da3d",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Sharpe ratio",
+    "difficulty": "Medium",
+    "question": "Risk-free rate 5%, market return 18%. Fund A: return 23%, SD 30%, beta 1.3; Fund B: return 20%, SD 19%, beta 1.2; Fund C: return 19%, SD 17%, beta 1.1; Market index: return 18%, SD 15%, beta 1. Which has the highest Sharpe ratio?",
+    "options": [
+      "Fund A",
+      "Fund C",
+      "Market index",
+      "Fund B"
+    ],
+    "correct": 2,
+    "explanation": "Fund A: 0.6000; Fund B: 0.7895; Fund C: 0.8235; Market index: 0.8667. Compare the measures in consistent units.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "b4766ac9e6a131f84a584f374191afa7",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Treynor measure",
+    "difficulty": "Medium",
+    "question": "A portfolio earns 15.95%, risk-free return is 4.25%, market return is 13.2%, beta is 0.92, total SD is 18.4% and residual SD is 5.9%. Calculate its Treynor measure as a decimal return per unit beta.",
+    "options": [
+      "0.0377",
+      "0.1734",
+      "0.6359",
+      "0.1272"
+    ],
+    "correct": 3,
+    "explanation": "Calculation: (15.95 − 4.25)/(100 × 0.92). Answer: 0.1272.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "4ea6a92afaaad4748c20660f078ab709",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Net asset value",
+    "difficulty": "Easy",
+    "question": "A fund has $47.5 million in assets, $0.045 million in liabilities and 4 million shares outstanding. What is NAV per share?",
+    "options": [
+      "11.89 dollars",
+      "9.49 dollars",
+      "11.88 dollars",
+      "11.86 dollars"
+    ],
+    "correct": 3,
+    "explanation": "NAV = (47.5 − 0.045) / 4. Answer: 11.86 dollars.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "63e0131d7c69332a12f364aa6f7d5059",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Beta-adjusted performance",
+    "difficulty": "Hard",
+    "question": "A portfolio earns 27%, risk-free return is 8.5%, market return is 20%, beta is 2.45, total SD is 32% and residual SD is 11%. What is its return when combined with risk-free borrowing or lending to target beta of 1?",
+    "options": [
+      "16.05%",
+      "20.00%",
+      "27.00%",
+      "53.82%"
+    ],
+    "correct": 0,
+    "explanation": "Calculation: 8.5 + (27 − 8.5)/2.45. Answer: 16.05%.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "d93e192d95e77d56656b60485bd77743",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Net asset value",
+    "difficulty": "Medium",
+    "question": "A portfolio is worth $357 million; accrued liabilities are $21 million and 14 million shares are outstanding. Calculate NAV.",
+    "options": [
+      "22.40 dollars",
+      "27.00 dollars",
+      "24.00 dollars",
+      "25.50 dollars"
+    ],
+    "correct": 2,
+    "explanation": "NAV = (357 − 21)/14. Answer: 24.00 dollars.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "aa7ea064460fd65ba283f4c651686172",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fees and loads",
+    "difficulty": "Easy",
+    "question": "A fund charging a sales commission to enter or exit is classified as what?",
+    "options": [
+      "Index fund",
+      "Sector fund",
+      "Load fund",
+      "No-load fund"
+    ],
+    "correct": 2,
+    "explanation": "A sales load is a purchase or redemption commission.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "df497b9470c84ae2923d852e8f45362a",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Time-weighted returns",
+    "difficulty": "Medium",
+    "question": "Annual share prices at successive year boundaries are [190, 200, 200, 200]; dividends per share for the respective years are [0, 0, 0]. Calculate the arithmetic time-weighted return (annual percentage).",
+    "options": [
+      "1.75%",
+      "5.26%",
+      "1.72%",
+      "2.61%"
+    ],
+    "correct": 0,
+    "explanation": "Annual returns: 5.263158%, 0.000000%, 0.000000%. Average the annual returns. Answer: 1.75%.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "0ebb57bbf5dd95ffcba371bc4ec04457",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Sharpe ratio",
+    "difficulty": "Hard",
+    "question": "In the review example, stock A has excess-return regression 2.5% + 1.75(Rm − Rf), residual SD 12.5%, total SD 35.6%, Rf 6% and Rm 14%. Calculate its Sharpe ratio.",
+    "options": [
+      "9.4286",
+      "1.3200",
+      "0.4635",
+      "0.0702"
+    ],
+    "correct": 2,
+    "explanation": "Expected excess return = 16.5%. Use total SD. Answer: 0.4635.",
+    "source": "Review for exam 3.pptx, review question 7 (original regression)"
+  },
+  {
+    "id": "725dad7b04a23bd5a910a6c3374363b4",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fund performance",
+    "difficulty": "Hard",
+    "question": "Of 500 managers, 50 are skilled and always rank in the top half. The remaining top-half slots are randomly filled each year independently. What percentage of this year’s top-half managers are expected to repeat next year?",
+    "options": [
+      "60.00%",
+      "20.00%",
+      "55.56%",
+      "50.00%"
+    ],
+    "correct": 2,
+    "explanation": "50 skilled repeat; 200 lucky winners each have probability 0.444444 of repeating. Divide expected repeats by 250. Answer: 55.56%.",
+    "source": "Chapter_04&20_PPT.pptx, slide 18 (new scenario)"
+  },
+  {
+    "id": "9f1fc741684c0ff8fd7e1797b430d2cc",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Information ratio",
+    "difficulty": "Medium",
+    "question": "Risk-free rate 6%, market return 19%. Fund A: return 20%, residual SD 4%, beta 0.8; Fund B: return 21%, residual SD 1.25%, beta 1; Fund C: return 23%, residual SD 1.2%, beta 1.2. Which has the highest Information ratio?",
+    "options": [
+      "Funds A and B tie",
+      "Fund B",
+      "Fund A",
+      "Fund C"
+    ],
+    "correct": 1,
+    "explanation": "Fund A: 0.9000; Fund B: 1.6000; Fund C: 1.1667. Compare the measures in consistent units.",
+    "source": "Chapter 18 Practice_w_answers.pdf, question 4"
+  },
+  {
+    "id": "293f47cdca875f5b0791537fa7939769",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Information ratio",
+    "difficulty": "Hard",
+    "question": "A portfolio earns 19.85%, risk-free return is 5.75%, market return is 15.6%, beta is 1.46, total SD is 23.2% and residual SD is 7.7%. Calculate its Information ratio.",
+    "options": [
+      "-0.0121",
+      "-0.0365",
+      "0.6078",
+      "1.8312"
+    ],
+    "correct": 1,
+    "explanation": "Calculation: [19.85 − 5.75 − 1.46 × (15.6 − 5.75)]/7.7. Answer: -0.0365.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "8d08e8b1c10768e737621d19d8b948b0",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fund performance",
+    "difficulty": "Hard",
+    "question": "Of 600 managers, 120 are skilled and always rank in the top half. The remaining top-half slots are randomly filled each year independently. What percentage of this year’s top-half managers are expected to repeat next year?",
+    "options": [
+      "40.00%",
+      "70.00%",
+      "62.50%",
+      "50.00%"
+    ],
+    "correct": 2,
+    "explanation": "120 skilled repeat; 180 lucky winners each have probability 0.375000 of repeating. Divide expected repeats by 300. Answer: 62.50%.",
+    "source": "Chapter_04&20_PPT.pptx, slide 18 (new scenario)"
+  },
+  {
+    "id": "b8eed886fdeb674be67ecb04a2509e2b",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "20",
+    "chapterTitle": "Hedge Funds",
+    "topic": "Market neutrality",
+    "difficulty": "Medium",
+    "question": "Alpha-seeking hedge funds typically ___ relative mispricing and ___ broad market exposure.",
+    "options": [
+      "Bet on; bet on",
+      "Bet on; hedge",
+      "Hedge; hedge",
+      "Hedge; bet on"
+    ],
+    "correct": 1,
+    "explanation": "They seek relative-value alpha while reducing broad market risk.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "54a739593a6fb5c43bcf47cc6d4839a9",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Jensen alpha",
+    "difficulty": "Medium",
+    "question": "The risk-free return is 4%, beta is 1.2, alpha is 1%, and the managed portfolio return is 14%. What is the market return?",
+    "options": [
+      "11.50%",
+      "15.00%",
+      "12.33%",
+      "9.00%"
+    ],
+    "correct": 0,
+    "explanation": "1% = 14% − 4% − 1.2(Rm − 4%); Rm = 11.5%.",
+    "source": "Review for exam 3.pptx, review question 4"
+  },
+  {
+    "id": "753bb5bc7e31be099dce2baa6a013a21",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Share redemptions",
+    "difficulty": "Medium",
+    "question": "A fund with $473 million assets, $23 million liabilities and 50 million shares redeems 2 million shares at NAV. What is the NAV afterward, assuming no transaction costs?",
+    "options": [
+      "8.64 dollars",
+      "9.00 dollars",
+      "9.10 dollars",
+      "9.48 dollars"
+    ],
+    "correct": 1,
+    "explanation": "(455.0 − 23) / (50 − 2) = 9.0. Answer: 9.00 dollars.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "03311ef72f0de9e8389365b0ea04147e",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "20",
+    "chapterTitle": "Hedge Funds",
+    "topic": "Pairs trading",
+    "difficulty": "Medium",
+    "question": "A manager buys the cheaper of two historically similar stocks and shorts the more expensive one. Which technique is being used?",
+    "options": [
+      "Target-date allocation",
+      "Index replication",
+      "Directional market timing",
+      "Pairs trading"
+    ],
+    "correct": 3,
+    "explanation": "Pairs trading seeks convergence in relative prices.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "7928659ab97e1fe54d9d0f6ef25bc58b",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Time-weighted returns",
+    "difficulty": "Medium",
+    "question": "Annual share prices at successive year boundaries are [100, 120, 90, 100]; dividends per share for the respective years are [4, 4, 4]. Calculate the geometric time-weighted return (annual percentage).",
+    "options": [
+      "5.96%",
+      "-0.16%",
+      "3.92%",
+      "12.24%"
+    ],
+    "correct": 2,
+    "explanation": "Annual returns: 24.000000%, -21.666667%, 15.555556%. Compound growth factors and take the nth root. Answer: 3.92%.",
+    "source": "Chapter 18 Practice_w_answers.pdf, question 1; November 10 class quiz"
+  },
+  {
+    "id": "eaaeec740db0c96a3d48935431b2470c",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Time-weighted returns",
+    "difficulty": "Easy",
+    "question": "In measuring comparative performance of fund managers, which return method is preferred when managers do not control external cash flows?",
+    "options": [
+      "Time-weighted",
+      "Internal rate of return",
+      "Dollar-weighted",
+      "Total dollars earned"
+    ],
+    "correct": 0,
+    "explanation": "Time weighting removes the effect of external cash flow sizes.",
+    "source": "Review for exam 3.pptx, review question 6"
+  },
+  {
+    "id": "45bed8db5ab09fa20c5287c5a116466e",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "20",
+    "chapterTitle": "Hedge Funds",
+    "topic": "Transparency and liquidity",
+    "difficulty": "Easy",
+    "question": "Compared with mutual funds, hedge funds and private equity typically are ___ transparent because of ___ strict disclosure regulation.",
+    "options": [
+      "Less; more",
+      "More; more",
+      "More; less",
+      "Less; less"
+    ],
+    "correct": 3,
+    "explanation": "Private funds generally have less public disclosure.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "c3b2e6b09b3badefce4a2d4c94984e1d",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Treynor measure",
+    "difficulty": "Medium",
+    "question": "A portfolio earns 19.2%, risk-free return is 5.5%, market return is 15.2%, beta is 1.37, total SD is 22.4% and residual SD is 7.4%. Calculate its Treynor measure as a decimal return per unit beta.",
+    "options": [
+      "0.1000",
+      "0.1401",
+      "0.6116",
+      "0.0030"
+    ],
+    "correct": 0,
+    "explanation": "Calculation: (19.2 − 5.5)/(100 × 1.37). Answer: 0.1000.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "910bc2e7ab356b588cd41a0bbb455f85",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Treynor measure",
+    "difficulty": "Hard",
+    "question": "In the review example, stock A has excess-return regression 2.5% + 1.75(Rm − Rf), residual SD 12.5%, total SD 35.6%, Rf 6% and Rm 14%. Calculate its Treynor measure as a decimal return per unit beta.",
+    "options": [
+      "0.0943",
+      "0.4635",
+      "9.4286",
+      "0.0143"
+    ],
+    "correct": 0,
+    "explanation": "Expected excess return = 16.5%. Use decimal excess return divided by beta. Answer: 0.0943.",
+    "source": "Review for exam 3.pptx, review question 7 (original regression)"
+  },
+  {
+    "id": "60dc8c7ff3340978031ab634739de1df",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "20",
+    "chapterTitle": "Hedge Funds",
+    "topic": "Nondirectional strategies",
+    "difficulty": "Medium",
+    "question": "A fund seeks profit from temporary discrepancies between related securities rather than predicting overall market direction. Which strategy is this?",
+    "options": [
+      "Target maturity",
+      "Passive buy-and-hold",
+      "Directional",
+      "Nondirectional"
+    ],
+    "correct": 3,
+    "explanation": "Relative pricing rather than broad market direction drives the strategy.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "1dfba6175fc400374979ac794057e163",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Treynor measure",
+    "difficulty": "Easy",
+    "question": "Two portfolios have the same positive excess return and positive betas, but A has higher beta. Under Treynor, how does A perform relative to B?",
+    "options": [
+      "Impossible without alpha",
+      "Better",
+      "Worse",
+      "Equally well"
+    ],
+    "correct": 2,
+    "explanation": "With positive excess return, dividing by a larger beta reduces Treynor.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "2def840ed9e4e77aec0cc078c11e0642",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Share redemptions",
+    "difficulty": "Medium",
+    "question": "A fund with $490 million assets, $10 million liabilities and 80 million shares redeems 3 million shares at NAV. What is the NAV afterward, assuming no transaction costs?",
+    "options": [
+      "5.90 dollars",
+      "6.13 dollars",
+      "5.78 dollars",
+      "6.00 dollars"
+    ],
+    "correct": 3,
+    "explanation": "(472.0 − 10) / (80 − 3) = 6.0. Answer: 6.00 dollars.",
+    "source": "November 17 class quiz"
+  },
+  {
+    "id": "33902a3ab913f3fc56ba097ae1260497",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fund classifications",
+    "difficulty": "Easy",
+    "question": "A fund invests in commercial paper and short-term bank certificates. Which classification fits best?",
+    "options": [
+      "Equity sector fund",
+      "Target-date fund",
+      "Global equity fund",
+      "Money market mutual fund"
+    ],
+    "correct": 3,
+    "explanation": "Money market funds invest in short-term instruments.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "a0488b6fc8bdd4620962124e63fc7daa",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Sharpe ratio",
+    "difficulty": "Easy",
+    "question": "Two portfolios have the same mean return and standard deviation, but A has higher beta. Under Sharpe, how does A perform relative to B?",
+    "options": [
+      "Worse",
+      "Impossible without alpha",
+      "Better",
+      "Equally well"
+    ],
+    "correct": 3,
+    "explanation": "Sharpe uses total volatility, not beta.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "706713f1ca38cd33a5d2e193a11f6956",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Dollar-weighted returns",
+    "difficulty": "Easy",
+    "question": "The dollar-weighted return on a portfolio is equivalent to:",
+    "options": [
+      "The time-weighted return",
+      "The geometric average return",
+      "The arithmetic average return",
+      "The portfolio’s internal rate of return"
+    ],
+    "correct": 3,
+    "explanation": "IRR discounts the actual investment cash flows to zero NPV.",
+    "source": "Review for exam 3.pptx, review question 5"
+  },
+  {
+    "id": "6f06ea82265d5527213afc9383e6e2f2",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Performance measure selection",
+    "difficulty": "Medium",
+    "question": "Which measure compares candidates for one of several diversified subportfolios?",
+    "options": [
+      "Treynor measure",
+      "Total standard deviation",
+      "Dollar-weighted return",
+      "Information ratio"
+    ],
+    "correct": 0,
+    "explanation": "Systematic risk is relevant when residual risk is diversified.",
+    "source": "Chapter_18_PPT.pptx"
+  },
+  {
+    "id": "5eacb0b7ca1a7b1065f448e190293e36",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Time-weighted returns",
+    "difficulty": "Medium",
+    "question": "Annual share prices at successive year boundaries are [190, 220, 180, 190]; dividends per share for the respective years are [5, 5, 5]. Calculate the arithmetic time-weighted return (annual percentage).",
+    "options": [
+      "10.85%",
+      "3.62%",
+      "-0.43%",
+      "2.56%"
+    ],
+    "correct": 1,
+    "explanation": "Annual returns: 18.421053%, -15.909091%, 8.333333%. Average the annual returns. Answer: 3.62%.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "5e2039c71679700bad20879aaed991a4",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Net asset value",
+    "difficulty": "Medium",
+    "question": "A portfolio is worth $612 million; accrued liabilities are $27 million and 25 million shares are outstanding. Calculate NAV.",
+    "options": [
+      "23.40 dollars",
+      "25.56 dollars",
+      "24.48 dollars",
+      "22.50 dollars"
+    ],
+    "correct": 0,
+    "explanation": "NAV = (612 − 27)/25. Answer: 23.40 dollars.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "db2541ba747f4be6f9afa5e272137857",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fees and loads",
+    "difficulty": "Hard",
+    "question": "An investor contributes $9,000 to a fund with a 2.5% front-end load on the contribution, 11% annual gross return and annual fees reducing return by 1.3 percentage points. What is the value after 7 years, with reinvestment?",
+    "options": [
+      "18,218.31 dollars",
+      "8,941.73 dollars",
+      "17,206.36 dollars",
+      "16,776.20 dollars"
+    ],
+    "correct": 3,
+    "explanation": "9000 × (1 − 0.025) × (1 + 0.11 − 0.013)^7. Answer: 16,776.20 dollars.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "8cf09f55e1d6aa0cb8f9f5080eece492",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Performance measure selection",
+    "difficulty": "Medium",
+    "question": "Which measure should be used to select an active portfolio to combine with an existing passive market-index fund?",
+    "options": [
+      "Information ratio",
+      "Arithmetic average return",
+      "Raw standard deviation",
+      "Treynor measure"
+    ],
+    "correct": 0,
+    "explanation": "The active sleeve is assessed by alpha per unit of residual risk.",
+    "source": "Chapter_18_PPT.pptx"
+  },
+  {
+    "id": "9bc7029cb0baf2afb2a049ed97a0801d",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Information ratio",
+    "difficulty": "Hard",
+    "question": "A portfolio earns 16.6%, risk-free return is 4.5%, market return is 13.6%, beta is 1.01, total SD is 19.2% and residual SD is 6.2%. Calculate its Information ratio.",
+    "options": [
+      "0.4692",
+      "0.1515",
+      "0.6302",
+      "1.9516"
+    ],
+    "correct": 0,
+    "explanation": "Calculation: [16.6 − 4.5 − 1.01 × (13.6 − 4.5)]/6.2. Answer: 0.4692.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "99fe1b2d820a833a052e547928e4cdae",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Jensen alpha",
+    "difficulty": "Medium",
+    "question": "Risk-free rate 6%, market return 18%. Fund A: return 17.6%, SD 10%, beta 1.2; Fund B: return 17.5%, SD 20%, beta 1; Fund C: return 17.4%, SD 30%, beta 0.8. Which has the highest Jensen alpha?",
+    "options": [
+      "Fund A",
+      "Funds A and B tie",
+      "Fund B",
+      "Fund C"
+    ],
+    "correct": 3,
+    "explanation": "Fund A: -2.8000; Fund B: -0.5000; Fund C: 1.8000. Compare the measures in consistent units.",
+    "source": "Chapter 18 Practice_w_answers.pdf, question 2"
+  },
+  {
+    "id": "f1e7b7a24df41a07809849a99a53be0f",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Net asset value",
+    "difficulty": "Easy",
+    "question": "A fund has $800 million in assets, $40 million in liabilities and 40 million shares outstanding. What is NAV per share?",
+    "options": [
+      "20.00 dollars",
+      "18.54 dollars",
+      "19.00 dollars",
+      "21.00 dollars"
+    ],
+    "correct": 2,
+    "explanation": "NAV = (800 − 40) / 40. Answer: 19.00 dollars.",
+    "source": "Review for exam 3.pptx, review question 8"
+  },
+  {
+    "id": "6d9b85fe18bee50295b805bafe8b71d9",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "20",
+    "chapterTitle": "Hedge Funds",
+    "topic": "Transparency and liquidity",
+    "difficulty": "Easy",
+    "question": "Which feature is more characteristic of a private hedge fund than a conventional open-end mutual fund?",
+    "options": [
+      "An initial redemption lock-up",
+      "A guarantee against capital loss",
+      "Public portfolio reporting for all investors",
+      "Daily redemption at NAV"
+    ],
+    "correct": 0,
+    "explanation": "Hedge funds may restrict withdrawals for a specified period.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "52dd5653dded9300e080e49d571cde21",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fees and loads",
+    "difficulty": "Easy",
+    "question": "A contingent deferred sales load is commonly called a:",
+    "options": [
+      "Front-end load",
+      "12b-1 charge",
+      "Back-end load",
+      "Top-end commission"
+    ],
+    "correct": 2,
+    "explanation": "A deferred load applies when shares are redeemed.",
+    "source": "Supplied Exam 3 homework"
+  },
+  {
+    "id": "d263b2f9d1e1c2d77863d188b906267d",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Dollar-weighted returns",
+    "difficulty": "Hard",
+    "question": "An investor has successive annual net cash flows [-300, -228, 110, 416] dollars. What is the annual dollar-weighted return?",
+    "options": [
+      "5.9630%",
+      "-0.1607%",
+      "-0.3215%",
+      "3.9249%"
+    ],
+    "correct": 1,
+    "explanation": "Solve NPV = 0 using cash flows [-300, -228, 110, 416]. Answer: -0.1607%.",
+    "source": "Chapter 18 Practice_w_answers.pdf, question 1; November 10 class quiz"
+  },
+  {
+    "id": "08084fd475c537a269d75db8ea38d3ad",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Information ratio",
+    "difficulty": "Hard",
+    "question": "In the review example, stock B has excess-return regression 3% + 0.9(Rm − Rf), residual SD 11.4%, total SD 13.9%, Rf 6% and Rm 14%. Calculate its Information ratio.",
+    "options": [
+      "0.2632",
+      "0.8947",
+      "0.7338",
+      "0.2158"
+    ],
+    "correct": 0,
+    "explanation": "Expected excess return = 10.2%. Use alpha divided by residual SD. Answer: 0.2632.",
+    "source": "Review for exam 3.pptx, review question 7 (original regression)"
+  },
+  {
+    "id": "713c7240e5c1f1b179d281d9eef20d29",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fund classifications",
+    "difficulty": "Easy",
+    "question": "A fund invests mainly in Japanese and Korean securities. Which classification is most specific?",
+    "options": [
+      "Money market fund",
+      "Global fund",
+      "Domestic sector fund",
+      "International regional fund"
+    ],
+    "correct": 3,
+    "explanation": "A regional fund focuses on a geographic area.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "2d1788225fb295bbad68059dddf0fc94",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Beta-adjusted performance",
+    "difficulty": "Hard",
+    "question": "A portfolio earns 20.5%, risk-free return is 6%, market return is 16%, beta is 1.55, total SD is 24% and residual SD is 8%. What is its return when combined with risk-free borrowing or lending to target beta of 1?",
+    "options": [
+      "15.35%",
+      "28.47%",
+      "16.00%",
+      "20.50%"
+    ],
+    "correct": 0,
+    "explanation": "Calculation: 6 + (20.5 − 6)/1.55. Answer: 15.35%.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "a556f57968bd2a6cf5ff0689957128aa",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Jensen alpha",
+    "difficulty": "Medium",
+    "question": "A portfolio earns 21.15%, risk-free return is 6.25%, market return is 16.4%, beta is 1.64, total SD is 24.8% and residual SD is 8.3%. Calculate its Jensen alpha.",
+    "options": [
+      "14.90%",
+      "4.50%",
+      "-1.75%",
+      "1.75%"
+    ],
+    "correct": 2,
+    "explanation": "Calculation: 21.15 − 6.25 − 1.64 × (16.4 − 6.25). Answer: -1.75%.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "9276ed0015d0c83dacaf185404bcdef0",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Beta-adjusted performance",
+    "difficulty": "Hard",
+    "question": "A portfolio earns 23.75%, risk-free return is 7.25%, market return is 18%, beta is 2, total SD is 28% and residual SD is 9.5%. What is its return when combined with risk-free borrowing or lending to target beta of 1?",
+    "options": [
+      "23.75%",
+      "15.50%",
+      "18.00%",
+      "40.25%"
+    ],
+    "correct": 1,
+    "explanation": "Calculation: 7.25 + (23.75 − 7.25)/2. Answer: 15.50%.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "1c6cec44b65f279cf84a70b9fb5ce317",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "20",
+    "chapterTitle": "Hedge Funds",
+    "topic": "Fees",
+    "difficulty": "Medium",
+    "question": "A hedge fund charges 20% of gains above a 5% hurdle, ignoring all other fees. On $1 million invested, gross return is 12%. What is the incentive fee?",
+    "options": [
+      "$24,000",
+      "$14,000",
+      "$10,000",
+      "$70,000"
+    ],
+    "correct": 1,
+    "explanation": "20% × (12% − 5%) × $1 million = $14,000.",
+    "source": "Chapter_04&20_PPT.pptx, fee structure (new scenario)"
+  },
+  {
+    "id": "66fc93940958e81a23c4f790ab17be8a",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "18",
+    "chapterTitle": "Active Investment Management",
+    "topic": "Treynor measure",
+    "difficulty": "Medium",
+    "question": "A portfolio earns 25.7%, risk-free return is 8%, market return is 19.2%, beta is 2.27, total SD is 30.4% and residual SD is 10.4%. Calculate its Treynor measure as a decimal return per unit beta.",
+    "options": [
+      "0.0780",
+      "0.1132",
+      "-0.0340",
+      "0.5822"
+    ],
+    "correct": 0,
+    "explanation": "Calculation: (25.7 − 8)/(100 × 2.27). Answer: 0.0780.",
+    "source": "Chapter_18_PPT.pptx, new practice"
+  },
+  {
+    "id": "7628fb722d45b738d1db6ab95b66edad",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Share redemptions",
+    "difficulty": "Medium",
+    "question": "A fund has $490 million assets, $10 million liabilities, and 80 million shares. It redeems 3 million shares at NAV. What is its remaining portfolio value in dollars?",
+    "options": [
+      "462,000,000",
+      "472,000,000",
+      "487,000,000",
+      "490,000,000"
+    ],
+    "correct": 1,
+    "explanation": "NAV = $6. Assets fall by $18 million. Answer: 472,000,000.",
+    "source": "November 17 class quiz"
+  },
+  {
+    "id": "ae5c4bbe4ded2427ea0b20e67fba13cf",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "4",
+    "chapterTitle": "Mutual Funds and Other Investment Companies",
+    "topic": "Fees and loads",
+    "difficulty": "Hard",
+    "question": "An investor contributes $15,000 to a fund with a 4.5% front-end load on the contribution, 8.5% annual gross return and annual fees reducing return by 0.9 percentage points. What is the value after 3 years, with reinvestment?",
+    "options": [
+      "18,686.50 dollars",
+      "15,155.85 dollars",
+      "18,297.17 dollars",
+      "17,845.61 dollars"
+    ],
+    "correct": 3,
+    "explanation": "15000 × (1 − 0.045) × (1 + 0.085 − 0.009)^3. Answer: 17,845.61 dollars.",
+    "source": "Chapter_04&20_PPT.pptx"
+  },
+  {
+    "id": "6001a60ed943dcd72bde47ab59127480",
+    "course": "FIN427",
+    "exam": "Exam 3",
+    "chapter": "20",
+    "chapterTitle": "Hedge Funds",
+    "topic": "Statistical arbitrage",
+    "difficulty": "Medium",
+    "question": "Why might a statistical arbitrage fund spread trades across many small relative-pricing opportunities?",
+    "options": [
+      "To replicate a benchmark exactly",
+      "To average across uncertain individual trades",
+      "To eliminate all trading costs",
+      "To guarantee each trade profits"
+    ],
+    "correct": 1,
+    "explanation": "Diversifying relative-value bets may reduce trade-specific risk; profit is not guaranteed.",
+    "source": "Chapter_04&20_PPT.pptx"
   }
 ]
