@@ -1,6 +1,6 @@
 {
   "format": "study-arena-sharded-v1",
-  "count": 1093,
+  "count": 1193,
   "parts": [
     {
       "path": "community-questions.json.parts/acctg-433-bd777b5bb8/exam-2-46678cb899/0001.json",
@@ -54,9 +54,9 @@
       "path": "community-questions.json.parts/fin481-2ff754c005/exam-3-008a496d47/0001.json",
       "course": "FIN481",
       "exam": "Exam 3",
-      "count": 100,
-      "bytes": 56173,
-      "sha256": "520b94468fda339d45a8a24db7ddeeaa08de155b2f997e2e7c2b88e8788770bb"
+      "count": 200,
+      "bytes": 111943,
+      "sha256": "4ca210294d74e33914274e1565b3b58e4a4a6a0de4860ece2938caefc93b8ef3"
     }
   ]
 }
